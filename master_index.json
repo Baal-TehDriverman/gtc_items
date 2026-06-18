@@ -1,0 +1,26 @@
+{
+  "campaign": "GRAND THEFT CYBERPUNK - The Book of Five Rings",
+  "total_items": 500,
+  "total_easter_eggs": 40,
+  "distribution": {
+    "GROUND (Chi) - Foundation": {"items": 100, "easter_eggs": 8},
+    "WATER (Sui) - Adaptability": {"items": 100, "easter_eggs": 8},
+    "FIRE (Ka) - Combat": {"items": 100, "easter_eggs": 8},
+    "WIND (Fu) - Tradition": {"items": 100, "easter_eggs": 8},
+    "VOID (Ku) - Transcendence": {"items": 100, "easter_eggs": 8}
+  },
+  "item_categories": [
+    "weapons", "cyberware", "clothing", "consumables", "quickhacks",
+    "vehicles", "shards", "jewelry", "implants", "ammo",
+    "grenades", "software", "blueprints", "keys", "collectibles"
+  ],
+  "rarity_tiers": {
+    "common": 0.40,
+    "uncommon": 0.25,
+    "rare": 0.15,
+    "epic": 0.10,
+    "legendary": 0.07,
+    "mythic": 0.03
+  },
+  "generated": "2026-06-18"
+}
